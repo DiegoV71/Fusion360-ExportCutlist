@@ -1,6 +1,7 @@
 {
   "autodeskProduct": "Fusion360",
   "type": "addin",
+  "id": "df53bcd5-0b52-43fa-b12f-2a7e85e5d374",
   "author": "Billy Keyes",
   "description": {
     "": "Export a cutlist file containing bodies of selected components"

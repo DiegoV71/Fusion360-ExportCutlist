@@ -21,7 +21,7 @@ document structure or workflow.
 
 ## Installation
 
-1. Download the [latest release](https://github.com/bluekeyes/Fusion360-ExportCutlist/archive/v0.6.1.zip)
+1. Open the [latest release](https://github.com/bluekeyes/Fusion360-ExportCutlist/releases/latest) and download the attached ExportCutlist ZIP. For older releases, choose **Source code (zip)**.
 2. Unzip the file on your computer
 3. Start Fusion and open the "Scripts & Addins" dialog (Shift+S)
 4. Click the "+" (plus) sign and select "Script or add-in from device"
@@ -165,3 +165,18 @@ MIT
 Pull requests or issues suggesting additional features or output formats are
 welcome. If reporting a bug, please attach or a link to a design that
 reproduces the issue.
+
+## Packaging a release
+
+Update the version in `ExportCutlist.manifest` and commit it before tagging the
+release. Keep the manifest ID across releases so add-in managers can recognize
+updates. From a checkout with the release tag available, run the following
+command with your tag (requires Make, Git, and Python 3.9 or later):
+
+```sh
+make release-zip TAG=v0.6.2
+```
+
+Attach the resulting `dist/ExportCutlist-v0.6.2.zip` under **Assets** in the
+draft GitHub Release before publishing it. The ZIP contains one
+`ExportCutlist/` folder ready to register in Fusion.

@@ -7,3 +7,6 @@ __pycache__/
 
 # virtualenvironment for linting
 venv/
+
+# generated release archives
+/dist/
